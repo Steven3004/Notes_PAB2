@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "363839369473",
+    "firebase_url": "https://latihanpab2-66b04-default-rtdb.firebaseio.com",
+    "project_id": "latihanpab2-66b04",
+    "storage_bucket": "latihanpab2-66b04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363839369473:android:72fa531918ea922c682b00",
+        "android_client_info": {
+          "package_name": "com.example.notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGQKZBKp9Fmpt89LALJqzGgIL1dLSYdrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
